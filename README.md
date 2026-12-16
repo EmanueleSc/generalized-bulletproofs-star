@@ -1,6 +1,6 @@
 # Generalized Bulletproofs*
 
-Generalized Bulletproofs* (GBP*, GBPStar) extends the folding scheme introduced in [Bulletproofs*](https://eprint.iacr.org/2026/586) to the Generalized Bulletproofs proof system.
+Generalized Bulletproofs\* (GBP\*, GBPStar) extends the folding scheme introduced in [Bulletproofs\*](https://eprint.iacr.org/2026/586) to the Generalized Bulletproofs proof system.
 
 ## Research document
 
